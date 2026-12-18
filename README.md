@@ -1,17 +1,17 @@
-# LH Synology Chunk Extension
+# LH SynoTunnel Chunk Extension
 
 ## 🇻🇳 Tiếng Việt
 
 ### Giới thiệu
 
-LH Synology Chunk là tiện ích mở rộng dành cho Chrome, Microsoft Edge và các trình duyệt Chromium, giúp tải file dung lượng lớn lên Synology File Station thông qua Cloudflare Tunnel mà không bị giới hạn 100 MB mỗi request.
+LH SynoTunnel Chunk là tiện ích mở rộng dành cho Chrome, Microsoft Edge và các trình duyệt Chromium, giúp tải file dung lượng lớn lên Synology File Station thông qua các dịch vụ tunnel hoặc reverse proxy mà không bị vướng giới hạn 100 MB mỗi request.
 
 **Tính năng chính:**
 - Tự động nhận diện Synology File Station trên nhiều domain và địa chỉ IP.
 - Tự động chia nhỏ file từ 90 MB trở lên.
 - Tùy chỉnh kích thước chunk tối đa 99,9 MB.
 - Giữ nguyên phương thức upload gốc đối với file nhỏ.
-- Không cần chỉnh sửa DSM hoặc Cloudflare Tunnel.
+- Không cần chỉnh sửa cấu hình DSM hay phía tunnel/proxy.
 - Không thu thập thông tin đăng nhập hoặc gửi dữ liệu ra bên ngoài.
 
 ### Hướng dẫn cài đặt
@@ -33,14 +33,14 @@ LH Synology Chunk là tiện ích mở rộng dành cho Chrome, Microsoft Edge v
 
 ### Overview
 
-LH Synology Chunk is a browser extension for Google Chrome, Microsoft Edge, and other Chromium-based browsers. It enables large file uploads to Synology File Station through Cloudflare Tunnel by splitting files into smaller requests to work around the 100 MB per-request upload limit.
+LH SynoTunnel Chunk is a browser extension for Google Chrome, Microsoft Edge, and other Chromium-based browsers. It enables large file uploads to Synology File Station through tunnel services or reverse proxies by splitting files into smaller requests to bypass the 100 MB per-request upload limit.
 
 **Key features:**
 - Automatically detects Synology File Station across multiple domains and IP addresses.
 - Automatically splits files of 90 MB or larger.
 - Customizable chunk size of up to 99.9 MB.
 - Preserves native upload behavior for smaller files.
-- No DSM or Cloudflare Tunnel modifications required.
+- No DSM or tunnel/proxy configuration modifications required.
 - No credential collection or external data transmission.
 
 ### Installation
